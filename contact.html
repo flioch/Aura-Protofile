@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AURA — personal portfolio, skills, projects and profile.">
+<meta name="theme-color" content="#7457F5">
+<title>AURA — Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<div class="topline"></div>
+<header class="header">
+ <a class="brand" href="index.html"><span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18 12 4l8 14M7 13h10" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span>AURA</a>
+ <nav class="nav" id="nav">
+  <a href="index.html" data-route="home">Home</a><a href="about.html" data-route="about">About</a><a href="skills.html" data-route="skills">Skills</a><a href="projects.html" data-route="projects">Projects</a><a href="contact.html" aria-current="page" class="active">Contact</a>
+ </nav>
+ <div class="actions">
+  <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☾</button>
+  <div class="profile-wrap">
+   <button class="profile-btn" id="profileToggle" aria-expanded="false"><span class="avatar" id="navAvatar">K</span><span class="profile-label" id="navName">Profile</span><span>⌄</span></button>
+   <div class="profile-menu" id="profileMenu"><a href="profile.html">My profile</a><a href="skills.html">My skills</a><a href="login.html">Sign in / Register</a><button id="logoutBtn">Sign out</button></div>
+  </div>
+  <a class="btn primary" href="login.html">Sign in ↗</a>
+  <button class="menu-btn" id="menuToggle" aria-label="Open navigation">☰</button>
+ </div>
+</header>
+<main>
+<section class="page" id="contact">
+ <div class="container subhero"><span class="eyebrow">Get in touch</span><h1>Let’s <span class="gradient">connect.</span></h1><p>For collaboration, questions, or professional inquiries, use the email address below.</p></div>
+ <div class="contact-box">
+  <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:24px">
+   <article class="card"><div class="card-icon">✉</div><h3>Email</h3><p><a href="mailto:khaalidjob@gmail.com">khaalidjob@gmail.com</a></p></article>
+   <article class="card"><div class="card-icon">⌖</div><h3>Location</h3><p>Hargeisa, Somaliland</p></article>
+  </div>
+  <p class="muted">Use the email link to contact me. A personal phone number is intentionally not displayed on this public-facing portfolio.</p>
+  <a class="btn primary" href="mailto:khaalidjob@gmail.com?subject=AURA%20Portfolio%20Inquiry">Email me ↗</a>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="footer-inner"><a class="brand" href="index.html"><span class="logo">A</span>AURA</a><span>© 2026 AURA · Personal portfolio</span><div class="footer-links"><a href="about.html">About</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a><a href="login.html">Account</a></div></div></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
